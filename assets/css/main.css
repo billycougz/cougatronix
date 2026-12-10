@@ -1698,8 +1698,10 @@ input, select, textarea {
 			box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
 		}
 
-		body.is-preload #site-logo {
+		body.is-preload #site-logo,
+		body.is-article-visible #site-logo {
 			opacity: 0;
+			pointer-events: none;
 		}
 
 		@media screen and (max-width: 736px) {
