@@ -389,6 +389,25 @@ body.is-article-visible #footer {
 	text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
 }
 
+#footer .site-credit {
+	margin: 0.45rem 0 0 0;
+	font-size: 0.65rem;
+	font-weight: 400;
+	letter-spacing: 0.12rem;
+	color: rgba(255, 255, 255, 0.55);
+	text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
+}
+
+#footer .site-credit a {
+	color: rgba(255, 255, 255, 0.68);
+	border-bottom-color: rgba(255, 255, 255, 0.3);
+}
+
+#footer .site-credit a:hover {
+	color: #ffffff;
+	border-bottom-color: transparent;
+}
+
 /* Responsive */
 
 @media screen and (max-width: 736px) {
