@@ -52,6 +52,7 @@
 	grid.addEventListener('click', function (e) {
 		var trigger = e.target.closest('.demo-card__trigger');
 		if (!trigger) return;
+		e.stopPropagation();
 		var card = trigger.closest('.demo-card');
 		if (card) {
 			activateCard(card);
