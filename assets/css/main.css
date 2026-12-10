@@ -1150,26 +1150,32 @@ input, select, textarea {
 		}
 
 		#bg:after {
-			-moz-transform: scale(1.125);
-			-webkit-transform: scale(1.125);
-			-ms-transform: scale(1.125);
-			transform: scale(1.125);
+			-moz-transform: scale(1.0);
+			-webkit-transform: scale(1.0);
+			-ms-transform: scale(1.0);
+			transform: scale(1.0);
 			-moz-transition: -moz-transform 0.325s ease-in-out, -moz-filter 0.325s ease-in-out;
 			-webkit-transition: -webkit-transform 0.325s ease-in-out, -webkit-filter 0.325s ease-in-out;
 			-ms-transition: -ms-transform 0.325s ease-in-out, -ms-filter 0.325s ease-in-out;
 			transition: transform 0.325s ease-in-out, filter 0.325s ease-in-out;
-			background-image: url("../../images/bg.jpg?v=1.2");
+			background-image: url("../../images/bg.jpg?v=1.4");
 			background-position: center;
 			background-size: cover;
 			background-repeat: no-repeat;
 			z-index: 1;
 		}
 
+		@media (orientation: landscape) {
+			#bg:after {
+				background-image: url("../../images/bg-landscape.jpg?v=1.0");
+			}
+		}
+
 		body.is-article-visible #bg:after {
-			-moz-transform: scale(1.0825);
-			-webkit-transform: scale(1.0825);
-			-ms-transform: scale(1.0825);
-			transform: scale(1.0825);
+			-moz-transform: scale(1.03);
+			-webkit-transform: scale(1.03);
+			-ms-transform: scale(1.03);
+			transform: scale(1.03);
 			-moz-filter: blur(0.2rem);
 			-webkit-filter: blur(0.2rem);
 			-ms-filter: blur(0.2rem);
@@ -1660,4 +1666,51 @@ input, select, textarea {
 
 		body.is-preload #footer {
 			opacity: 0;
+		}
+
+/* Site Logo */
+
+	#site-logo {
+		position: fixed;
+		top: 1.5rem;
+		left: 1.5rem;
+		z-index: 10;
+		border-bottom: 0;
+		display: block;
+		-moz-transition: opacity 0.5s ease, -moz-transform 0.2s ease;
+		-webkit-transition: opacity 0.5s ease, -webkit-transform 0.2s ease;
+		-ms-transition: opacity 0.5s ease, -ms-transform 0.2s ease;
+		transition: opacity 0.5s ease, transform 0.2s ease;
+	}
+
+		#site-logo:hover {
+			-moz-transform: scale(1.03);
+			-webkit-transform: scale(1.03);
+			-ms-transform: scale(1.03);
+			transform: scale(1.03);
+		}
+
+		#site-logo img {
+			display: block;
+			width: 140px;
+			height: auto;
+			border-radius: 6px;
+			box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+		}
+
+		body.is-preload #site-logo {
+			opacity: 0;
+		}
+
+		@media screen and (max-width: 736px) {
+
+			#site-logo {
+				top: 1rem;
+				left: 1rem;
+			}
+
+				#site-logo img {
+					width: 90px;
+				}
+
 		}
