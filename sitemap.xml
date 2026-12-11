@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://cougatronix.com/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cougatronix.com/footless-pedals/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cougatronix.com/custom-options/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cougatronix.com/gallery/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/lyxpro-gold.jpg</image:loc>
+      <image:title>Cougatronix Gold Top</image:title>
+      <image:caption>Gold LyxPro LP-style guitar with gold knobs and a built-in overdrive and distortion circuit</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/lyxpro-gold-no-eq.jpg</image:loc>
+      <image:title>Cougatronix Gold Top · No EQ</image:title>
+      <image:caption>Gold LyxPro LP-style guitar with no built-on equalizer controls, gain always 100%, silver toggle ignition switch, and yellow and blue LEDs</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/lyxpro-black-pushbutton.jpg</image:loc>
+      <image:title>Cougatronix Black · Silver Pushbutton</image:title>
+      <image:caption>Black LyxPro LP-style guitar with a silver pushbutton ignition switch and blue and yellow LEDs</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/lyxpro-black.jpg</image:loc>
+      <image:title>Cougatronix Black · Blue Ring</image:title>
+      <image:caption>Black LyxPro LP-style guitar with silver knobs and a blue LED-ring pushbutton ignition switch</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/lyxpro-sunburst.jpg</image:loc>
+      <image:title>Cougatronix Sunburst</image:title>
+      <image:caption>Right-handed sunburst LyxPro LP-style guitar with black and cream knobs and a lit “11” pushbutton</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/lyxpro-sunburst-lefty.jpg</image:loc>
+      <image:title>Cougatronix Sunburst Lefty</image:title>
+      <image:caption>Left-handed sunburst LyxPro LP-style guitar with black and orange knobs</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/epiphone-lilac.jpg</image:loc>
+      <image:title>Cougatronix Lilac</image:title>
+      <image:caption>Lilac Epiphone Les Paul with gold knobs and a built-in overdrive and distortion circuit</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/kgd-red-black.jpg</image:loc>
+      <image:title>Cougatronix Red Black Burst</image:title>
+      <image:caption>Red and black KGD guitar with gold knobs and a green overdrive LED lit</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/leo-jaymz-flag.jpg</image:loc>
+      <image:title>Cougatronix Stars &amp;amp; Stripes</image:title>
+      <image:caption>Leo Jaymz guitar with a red, white and blue American flag finish and silver knobs</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/leo-jaymz-green.jpg</image:loc>
+      <image:title>Cougatronix Green Burst</image:title>
+      <image:caption>Black and green flame-top Leo Jaymz guitar with black knobs</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cougatronix.com/images/gallery/ivy-green.jpg</image:loc>
+      <image:title>Cougatronix Emerald · The Simplest Configuration</image:title>
+      <image:caption>Green IVY ILS-300 LP-style guitar with gold knobs and a green power LED</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cougatronix.com/demos/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cougatronix.com/circuit/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cougatronix.com/faqs/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cougatronix.com/intro/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cougatronix.com/contact/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
