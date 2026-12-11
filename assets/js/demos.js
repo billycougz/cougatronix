@@ -47,6 +47,9 @@
 		iframe.setAttribute('allowfullscreen', '');
 		card.appendChild(iframe);
 		card.classList.add('is-playing');
+		if (typeof window.gtag === 'function') {
+			window.gtag('event', 'demo_video_play', { video_id: videoId, video_title: label });
+		}
 	}
 
 	grid.addEventListener('click', function (e) {

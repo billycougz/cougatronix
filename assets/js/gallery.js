@@ -218,6 +218,11 @@
 		buildThumbs();
 		dialog.removeAttribute('data-closing');
 		dialog.showModal();
+		if (typeof window.gtag === 'function') {
+			window.gtag('event', autoplay ? 'gallery_slideshow_start' : 'gallery_open', {
+				item_name: items[index].title
+			});
+		}
 		frame.focus({ preventScroll: true });
 		render();
 		if (autoplay) play(); else stop();
